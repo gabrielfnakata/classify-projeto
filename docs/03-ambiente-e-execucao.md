@@ -113,10 +113,6 @@ O contêiner do backend instala as extensões `vscjava.vscode-java-pack` e `vmwa
 
 Em um cliente SQL (DBeaver, Workbench etc.), use host `localhost`, a porta definida em `MYSQL_PORT`, o usuário e a senha informados no script, e o banco `classify`. O banco é criado automaticamente pela URL de conexão (`createDatabaseIfNotExist=true`).
 
-## Rodando sem Docker
-
-Não há instruções oficiais para isso. Em resumo, o backend precisa de JDK 21, MySQL, um servidor S3 compatível e as variáveis de [Configuração](04-configuracao.md), e roda com `./mvnw spring-boot:run` dentro de `backend/`. O frontend usa `npm install` e `npm run dev` dentro de `frontend/`, com `VITE_API_URL` apontando para a API.
-
 ## Cliente HTTP
 
 Para testar a API no Postman ou no Insomnia, faça `POST /auth/login` com `{"email": "...", "password": "..."}` e use o `accessToken` retornado como Bearer token. Nas requisições com corpo JSON, envie `Content-Type: application/json`; sem esse cabeçalho a API responde 415.
