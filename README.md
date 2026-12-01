@@ -1,3 +1,10 @@
+# Classify
+
+Sistema de gerenciamento de aulas (agenda, chamada, turmas, formulários e auditoria).
+
+> **Documentação técnica para manutenção do projeto: [`docs/`](docs/README.md).**
+> Arquitetura, configuração, banco de dados, segurança, referência da API, problemas conhecidos e guia de operação.
+
 # Passo a passo para executar o projeto
 
 **Observação: para rodar o projeto é necessário ter o Docker e o _plugin_ Docker Compose instalados.**
